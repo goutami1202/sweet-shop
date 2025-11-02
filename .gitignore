@@ -1,0 +1,10 @@
+logs
+*.log
+node_modules
+dist
+coverage
+.env
+.env.local
+.vscode
+.idea
+.DS_Store
